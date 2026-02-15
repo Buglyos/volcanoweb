@@ -1,1 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+.about-info {
+  background: #ecf0f1;
+  padding: 1.5rem;
+  border-radius: 8px;
+  max-width: 500px;
+  margin: 1.5rem 0;
+}
+
+p {
+  margin: 0.8rem 0;
+  font-size: 1.1rem;
+}
+
+strong {
+  min-width: 120px;
+  display: inline-block;
+}
