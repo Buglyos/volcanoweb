@@ -1,40 +1,25 @@
-<h2>Kutatók</h2>
+<h2>Kutatók listája</h2>
 
-<table border="1">
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Név</th>
-      <th>Szakterület</th>
-      <th>Intézmény</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr *ngFor="let r of researchers">
-      <td>{{ r.id }}</td>
-      <td>{{ r.name }}</td>
-      <td>{{ r.field }}</td>
-      <td>{{ r.institution }}</td>
-    </tr>
-  </tbody>
-</table>
+<div class="table-wrapper">
+  <table class="clean-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Név</th>
+        <th>Specializáció</th>
+        <th>Intézmény</th>
+        <th>Tapasztalat (év)</th>
+      </tr>
+    </thead>
 
-<h3>Új kutató létrehozása</h3>
-<form (ngSubmit)="createResearcher()">
-  <label>
-    Név:
-    <input [(ngModel)]="newResearcher.name" name="name">
-  </label>
-  <br>
-  <label>
-    Szakterület:
-    <input [(ngModel)]="newResearcher.field" name="field">
-  </label>
-  <br>
-  <label>
-    Intézmény:
-    <input [(ngModel)]="newResearcher.institution" name="institution">
-  </label>
-  <br>
-  <button type="submit">Létrehozás</button>
-</form>
+    <tbody>
+      <tr *ngFor="let r of researchers">
+        <td>{{ r.id }}</td>
+        <td>{{ r.full_name }}</td>
+        <td>{{ r.specialization }}</td>
+        <td>{{ r.affiliation }}</td>
+        <td>{{ r.experience_years }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

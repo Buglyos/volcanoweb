@@ -1,13 +1,28 @@
 import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-about',
-  templateUrl: './about.component.html',
-  styleUrls: ['./about.component.css']
+  standalone: true,
+  imports: [CommonModule],   
+  template: `
+    <div style="
+      max-width: 350px;
+      padding: 20px;
+      border-radius: 12px;
+      background: #f7f7f7;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    ">
+      <h2 style="margin-top:0;">Névjegy</h2>
+
+      <p><strong>Név:</strong> {{ name }}</p>
+      <p><strong>Osztály:</strong> {{ className }}</p>
+      <p><strong>Dátum:</strong> {{ today | date:'yyyy.MM.dd' }}</p>
+    </div>
+  `
 })
 export class AboutComponent {
-
-  name: string = 'Buglyos Attila';
-  className: string = 'XY osztály'; // ide írd a ténylegeset
-  today: Date = new Date();
+  name = 'Buglyos Attila';
+  className = 'II/E';
+  today = new Date();
 }

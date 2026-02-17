@@ -1,4 +1,13 @@
-<h2>Rólam</h2>
-<p>Név: {{ name }}</p>
-<p>Osztály: {{ className }}</p>
-<p>Dátum: {{ today | Date:'yyyy.MM.dd.' }}</p>
+<div style="
+  max-width: 350px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f7f7f7;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+">
+  <h2 style="margin-top: 0;">Rólam</h2>
+
+  <p><strong>Név:</strong> {{ name }}</p>
+  <p><strong>Osztály:</strong> {{ className }}</p>
+  <p><strong>Dátum:</strong> {{ today | date:'yyyy.MM.dd.' }}</p>
+</div>
